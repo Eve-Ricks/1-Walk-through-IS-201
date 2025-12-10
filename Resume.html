@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eve Ricks – BYU Résumé</title>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f5dc; /* beige */
+      color: #002255; /* BYU navy */
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: #3b4d61; /* smoky blue */
+      border-bottom: 8px solid #f5f5dc; /* beige border */
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    .logo {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 150px;  /* larger width */
+      height: auto;  /* keep proportions */
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+      background-color: #ffffff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    details {
+      border: 2px solid #f5f5dc;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      padding: 10px;
+      background-color: #fafafa;
+    }
+
+    summary {
+      font-size: 1.4em;
+      font-weight: bold;
+      color: #002255;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Add arrow to summary */
+    summary::after {
+      content: "▼";
+      font-size: 0.9em;
+      transition: transform 0.3s ease;
+    }
+
+    details[open] summary::after {
+      transform: rotate(180deg); /* arrow points up when open */
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: #002255;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top: 8px solid #f5f5dc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <img class="logo" src="images/byu-cougars-logo-png_seeklogo-183608.png" alt="BYU Logo" />
+    <h1>Eve Ricks</h1>
+    <p>Professional Résumé</p>
+  </div>
+
+  <!-- Resume Content -->
+  <main>
+    <details>
+      <summary>Education</summary>
+      <ul>
+        <li><strong>Brigham Young University</strong>, Provo UT — Class of 2028</li>
+        <li><strong>Kuna High School</strong>, Kuna ID — Class of 2025<br>
+          Graduated with Highest Honors, served in Student Government, earned 52 dual credits.
+        </li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Experience</summary>
+      <ul>
+        <li><strong>Roaring Springs Water Park</strong>, Meridian ID — Lifeguard (Summer 2023)<br>
+          Ensured guest safety, enforced rules, responded to emergencies. CPR/First Aid certified. Recognized as “Guard of the Week.”
+        </li>
+        <li><strong>Stella’s Ice Cream</strong>, Meridian ID — Scooper/Shift Lead (May 2024 – Aug 2025)<br>
+          Served customers, handled cash register, maintained store cleanliness. Managed operations as Shift Lead.
+        </li>
+        <li><strong>Legacy House</strong>, Spanish Fork UT — Server (Oct 2025)<br>
+          Delivered meals, accommodated dietary needs, built relationships with residents in assisted living.
+        </li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Skills</summary>
+      <ul>
+        <li>Customer Service & Team Leadership</li>
+        <li>CPR, First Aid, Water Rescue Certified</li>
+        <li>Cash Handling & POS Systems</li>
+        <li>Time Management & Reliability</li>
+        <li>Conflict Resolution & Problem Solving</li>
+        <li>Strong Communication Skills (verbal & written)</li>
+        <li>Ability to Work Under Pressure</li>
+        <li>Team Collaboration & Mentorship</li>
+        <li>Adaptability in Fast-Paced Environments</li>
+        <li>Attention to Detail & Organization</li>
+        <li>Basic Technical Skills: Microsoft Office, Google Workspace</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Awards & Honors</summary>
+      <ul>
+        <li>“Guard of the Week” – Roaring Springs Water Park</li>
+        <li>Graduated with Highest Honors – Kuna High School</li>
+      </ul>
+    </details>
+  </main>
+
+  <footer>
+    &copy; 2025 Eve Ricks | Brigham Young University
+  </footer>
+</body>
+</html>
